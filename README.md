@@ -10,7 +10,7 @@ Fishers, Indiana, USA · [github.com/voantony](https://github.com/voantony) · a
    Volunteer documentation written against the Omni Core source in October 2026: a guide to reducing transaction fees, a reference for every `-omnidebug` log category, and a correction to the `redeemaddress` RPC docs. These pages are not official Omni Layer documentation and had not been merged when this portfolio was published.
 
 2. **[Fedimint privacy and trust page (`fedimint.org#80`)](https://github.com/fedimint/fedimint.org/pull/80)**  
-   A volunteer docs fix, October 2026. The page said a simple majority of guardians could collude and that guardians can't see your transactions. I checked the fedimint source and rewrote it: a federation needs more than two thirds of guardians to sign, and guardians do see each transaction's amount and timing, they just can't link the notes. The pull request was closed without being merged.
+   A volunteer docs fix, October 2026. The page said a simple majority of guardians could collude and that guardians can't see your transactions. I checked the fedimint source and rewrote it: a federation needs more than two thirds of guardians to sign, and guardians do see each transaction's amount and timing, they just can't link the notes. Merged into fedimint.org on 7 December 2026 ([`1d8aa77`](https://github.com/fedimint/fedimint.org/commit/1d8aa77b5b54dad2ad35d8561f6caa93c945d4de)).
 
 ## Other published docs
 
