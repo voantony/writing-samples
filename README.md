@@ -15,5 +15,5 @@ I also maintain the user and install documentation for [OpenCourtVision](https:/
 
 ## Notes
 
-- I made only light wording edits here, and I removed a GitHub link from the agents essay. I did not add features, metrics, or employers.
+- I made only light wording edits here. I did not add features, metrics, or employers.
 - Personal projects are personal or volunteer work, not freelance contracts.
