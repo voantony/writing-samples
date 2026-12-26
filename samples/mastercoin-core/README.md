@@ -7,14 +7,19 @@ They are included as samples of three kinds of technical writing:
 specification, adversarial review, and research synthesis.
 
 Canonical copies live in the repo under
-[`doc/mastercoin/`](https://github.com/mastercoin-MSC/mastercoin-core/tree/maintained/doc/mastercoin);
-these are snapshots as of 12 December 2026.
+[`doc/mastercoin/`](https://github.com/mastercoin-MSC/mastercoin-core/tree/main/doc/mastercoin);
+these are snapshots from `main` as of 26 December 2026 (`PEG-DESIGN.md`
+incorporates the 12 December sign-off decisions and follow-up red-team
+and cross-model audit mitigations; `PEG-REDTEAM.md` and `BITVM-BRIDGE.md`
+are unchanged from 12 December 2026).
 
 1. **[PEG-DESIGN.md](PEG-DESIGN.md)** — *Specification.* The design for
    protocol-level pegged currencies: a bonded redemption fund, batched
    redemption epochs, an oracle heartbeat, and a failure rule (freeze
    issuance, then pay pro rata) written into the spec in advance.
-   Design discussion: [issue #38](https://github.com/mastercoin-MSC/mastercoin-core/issues/38).
+   Design discussion: [issue #38](https://github.com/mastercoin-MSC/mastercoin-core/issues/38);
+   C++ implementation merged in [PR #79](https://github.com/mastercoin-MSC/mastercoin-core/pull/79)
+   (parked at `NEVER_ACTIVATED_BLOCK` on mainnet).
 
 2. **[PEG-REDTEAM.md](PEG-REDTEAM.md)** — *Adversarial review.* The red-team
    pass over the peg design: three iterations of attack, hardening, and

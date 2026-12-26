@@ -14,4 +14,4 @@ to:
 
 > Class B redeem address (sender by default); validated, but has no effect for Class C
 
-This is volunteer documentation, not official Omni Layer documentation. It has not been merged into Omni Core.
+This began as volunteer documentation and was merged into `OmniLayer/omnicore` (`develop`) on 18 December 2026 ([`#1323`](https://github.com/OmniLayer/omnicore/pull/1323), [`f14a090`](https://github.com/OmniLayer/omnicore/commit/f14a09016b38cb7343a05363ef3a7745fe737c4a)).
