@@ -8,10 +8,11 @@ specification, adversarial review, and research synthesis.
 
 Canonical copies live in the repo under
 [`doc/mastercoin/`](https://github.com/mastercoin-MSC/mastercoin-core/tree/main/doc/mastercoin);
-these are snapshots from `main` as of 26 December 2026 (`PEG-DESIGN.md`
-incorporates the 12 December sign-off decisions and follow-up red-team
-and cross-model audit mitigations; `PEG-REDTEAM.md` and `BITVM-BRIDGE.md`
-are unchanged from 12 December 2026).
+these are snapshots as of 26 December 2026 (`PEG-DESIGN.md` incorporates
+the 12 December sign-off decisions and follow-up red-team and cross-model
+audit mitigations; `BITVM-BRIDGE.md` reflects the cross-reference and
+status refresh in [PR #837](https://github.com/mastercoin-MSC/mastercoin-core/pull/837);
+`PEG-REDTEAM.md` is unchanged from 12 December 2026).
 
 1. **[PEG-DESIGN.md](PEG-DESIGN.md)** — *Specification.* The design for
    protocol-level pegged currencies: a bonded redemption fund, batched
